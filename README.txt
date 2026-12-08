@@ -411,3 +411,5 @@ exported from Figma — each seeks the film), Style frames, Process (iterations 
 (collapsed <details>: comp tree, expression rigs, effect stacks, effect counts) and Reflection. Copy is verbatim from
 Figma. The separate "Glitch Storyboard" board image is NOT used. Type specimens are images, so the site keeps two
 typefaces. Diagrams/panels were cropped from 2× exports of each page frame (s0N-sb-*, s0N-proc-*, s0N-comptree, s0N-type-*).
+
+V80 — Résumé and email. assets/addison-mayhew-resume.pdf (one page) is linked from every page's nav ("Résumé") and footer, and from a Contact list (.direct: Email / Résumé / LinkedIn). addison.marlies@gmail.com now appears in Contact and every footer. CSS/JS bumped to ?v=80. To update the résumé, replace the PDF and keep the filename.

@@ -211,6 +211,8 @@ figure{margin:0}
 .hero-role{margin:22px 0 0;font:italic 400 clamp(24px,2.4vw,34px)/1.1 var(--serif)}
 .hero-lede{margin:28px 0 0;font:400 21px/1.45 var(--serif);max-width:26em}
 .hero-lede strong{font-weight:600}
+.hero-statement{margin:30px 0 0;font:500 clamp(28px,2.7vw,40px)/1.12 var(--serif);letter-spacing:-.015em;max-width:13em;text-wrap:balance}
+.hero-statement+.hero-lede{margin-top:16px;font-size:19px;color:var(--muted)}
 .hero-cue{display:inline-flex;align-items:center;gap:10px;margin-top:36px;font:500 14px/1 var(--sans);text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:6px}
 
 /* the demo reel is the centrepiece; prints and painted fragments are layered around it */
@@ -231,7 +233,7 @@ figure{margin:0}
 .hw-deer{grid-column:3/6;grid-row:1/8;align-self:start;margin:-4% 0 0 0;z-index:2;transform:rotate(-8deg);box-shadow:0 1px 1px rgba(0,0,0,.2),0 14px 26px rgba(40,30,20,.22)}
 .hw-cast{grid-column:12/13;grid-row:3/8;align-self:start;justify-self:start;width:clamp(140px,11.5vw,170px);margin-left:-70px;z-index:3;transform:rotate(7deg);box-shadow:0 1px 1px rgba(0,0,0,.2),0 14px 26px rgba(40,30,20,.22)}
 .hero-work .hw-cast{padding:9px 9px 26px}
-.hw-cast img{aspect-ratio:16/9;object-fit:cover}
+.hw-cast img{aspect-ratio:4/3;object-fit:cover;object-position:left top}
 .hw-card{grid-column:12/13;grid-row:6/8;align-self:start;justify-self:start;width:clamp(150px,12.5vw,185px);aspect-ratio:5/3.1;margin:-6% 0 0 -38px;z-index:2;transform:rotate(-5deg);
   background:linear-gradient(to bottom,transparent 15px,rgba(190,70,60,.6) 15px 16px,transparent 16px),repeating-linear-gradient(to bottom,transparent 0 13px,rgba(70,110,160,.38) 13px 14px) 0 16px/100% calc(100% - 16px) no-repeat,#fbf8f1 var(--canvas);background-size:auto,auto,320px 319px;
   box-shadow:0 1px 1px rgba(0,0,0,.16),0 10px 20px rgba(40,30,20,.16)}
@@ -242,17 +244,16 @@ figure{margin:0}
 @media (max-width:1200px){.hw-cast,.hw-playa,.hw-card{display:none}.hero-work{margin-left:0}.hw-note{font-size:16px;margin-left:-4%}}
 .hero-work .hw-deer{padding:9px}
 .hw-deer img{aspect-ratio:2/3;object-fit:cover}
-.hw-reel{grid-column:6/12;grid-row:1/13;z-index:4;transform:rotate(1.5deg)}
-.hw-reel .tape-top{top:-14px;width:110px}
-.hw-reel figcaption{position:absolute;left:50%;top:calc(100% + 14px);transform:translateX(-50%) rotate(-1.5deg);white-space:nowrap;font:400 12px/1.3 var(--sans);color:var(--ink)}
-.hw-reel figcaption strong{font-weight:600}
+.hw-feature{grid-column:6/12;grid-row:1/13;align-self:center;z-index:4;transform:rotate(1.5deg);box-shadow:0 2px 4px rgba(0,0,0,.18),0 34px 70px -8px rgba(40,30,20,.4)}
+.hero-work .hw-feature{padding:14px 14px 0}
+.hw-feature img{aspect-ratio:2/3;object-fit:cover}
+.hw-feature .tape-top{top:-14px;width:110px}
 .reel-frame{position:relative;height:100%;padding:8px;background:#0c0b0a;box-shadow:0 2px 4px rgba(0,0,0,.22),0 34px 70px rgba(23,24,20,.42)}
 .reel-frame video{width:100%;height:100%;object-fit:cover;background:#000}
 .reel-sound{position:absolute;right:10px;bottom:10px;z-index:2;border:0;border-radius:99px;padding:7px 11px;background:rgba(0,0,0,.6);color:#fff;font:500 12px/1 var(--sans);cursor:pointer}
 .reel-sound:hover{background:rgba(0,0,0,.8)}
 .hw-note{grid-column:1/6;grid-row:11/13;align-self:center;position:relative;z-index:5;margin:0 0 0 calc(-3% + 50px);font-size:24px;line-height:1.2;color:#2c241b}
 .ink{position:absolute;z-index:6;fill:none;stroke:var(--ink);stroke-width:1.6;stroke-linecap:round;opacity:.7;pointer-events:none}
-.ink-star{bottom:-3%;right:-9%;width:24px;height:24px;transform:rotate(12deg)}
 
 /* selected work: printed and taped onto the sage band */
 .work-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(44px,5vw,72px) clamp(24px,3vw,40px);margin:0;padding:0;list-style:none}
@@ -318,6 +319,12 @@ figure{margin:0}
 .contact-intro p:not(.kicker){font:400 21px/1.45 var(--serif);max-width:24em}
 .contact-intro .alt{font:italic 400 18px/1.5 var(--serif)!important;color:var(--muted);margin-top:24px;max-width:26em}
 .contact-intro a{color:var(--accent)}
+.direct{margin:28px 0 0;max-width:26em;border-top:1px solid rgba(242,235,220,.18)}
+.direct div{display:grid;grid-template-columns:7.5em minmax(0,1fr);align-items:baseline;gap:12px;padding:12px 0;border-bottom:1px solid rgba(242,235,220,.18)}
+.direct dt{font:500 11px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.direct dd{margin:0;font:400 19px/1.3 var(--serif);overflow-wrap:anywhere}
+.direct a{text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:1px}
+.direct a:hover{border-bottom-color:transparent}
 .contact-form{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:28px 24px}
 .contact-form label{display:flex;flex-direction:column;gap:8px;font:500 13px/1 var(--sans);color:var(--muted)}
 .contact-form .full{grid-column:1/-1}
@@ -527,7 +534,7 @@ body[class*="theme-"] .site-header{background:color-mix(in srgb,var(--paper) 90%
    ========================================================================== */
 
 /* typewriter labels for metadata: the "filed" layer under the pen notes */
-.label,.case-meta dt,.cap-detail,.work-meta p,.toc-title,.toc-count,.ic-label,.mn-parts,.footer-copy,.formats figcaption,.hw-reel figcaption{font-family:var(--mono)!important;letter-spacing:.02em}
+.label,.case-meta dt,.cap-detail,.work-meta p,.toc-title,.toc-count,.ic-label,.mn-parts,.footer-copy,.formats figcaption{font-family:var(--mono)!important;letter-spacing:.02em}
 .work-meta p,.cap-detail{font-size:12.5px}
 .case-meta dd{font-family:var(--serif)}
 .case-section>.label{font-family:var(--serif)!important;letter-spacing:-.02em}
@@ -1239,14 +1246,13 @@ body[class*="theme-"] .site-header{background:color-mix(in srgb,var(--paper) 90%
   .postmark{left:-26px}
   .postcard .pc-side label:first-of-type{margin-top:96px}
   :root{--header:58px}
-  .site-nav{gap:16px;font-size:12px}
+  .site-nav{gap:14px;font-size:12px}
   .hero-work{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto;aspect-ratio:auto;gap:36px 16px}
   .hero-work figure{grid-column:auto;grid-row:auto;transform:none;margin:0}
-  .hero-work .hw-reel{grid-column:1/-1;justify-self:center;width:74%;order:-1}
+  .hero-work .hw-feature{grid-column:1/-1;justify-self:center;width:74%;order:-1;transform:rotate(1deg)}
   .hw-kraft,.hw-note,.ink,.hw-deer,.hw-cast,.hw-playa,.hw-card{display:none}
   .hero-work .hw-hold{grid-column:1/-1;justify-self:center;width:74%;transform:rotate(-2deg)}
   .reel-frame{height:auto;aspect-ratio:9/16}
-  .hw-reel figcaption{position:static;transform:none;white-space:normal;margin-top:10px;text-align:center}
   .work-grid{grid-template-columns:1fr}
   .about .wrap,.desk-intro,.contact .wrap{grid-template-columns:1fr}
   .note-card{transform:none}
